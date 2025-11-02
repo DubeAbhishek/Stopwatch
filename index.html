@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Stopwatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>⏱️ Stopwatch</h1>
+
+    <div class="display" id="display">
+      <span id="hours" class="hidden">00:</span>
+      <span id="time">00:00</span>
+      <span class="ms" id="milliseconds">.00</span>
+    </div>
+
+    <div class="buttons">
+      <button class="start-btn" id="startBtn" onclick="start()">Start</button>
+      <button class="stop-btn" id="stopBtn" onclick="stop()">Stop</button>
+      <button class="reset-btn" id="resetBtn" onclick="reset()">Reset</button>
+      <button class="lap-btn" id="lapBtn" onclick="recordLap()">Lap</button>
+    </div>
+
+    <div class="laps" id="laps"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
